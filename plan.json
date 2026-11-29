@@ -42,6 +42,47 @@
     "greenonion": 3.4
    },
    "v": 2
+  },
+  "47": {
+   "mains": [
+    "salmon",
+    "jeyuk",
+    "miyeok",
+    "tomatoegg",
+    "janchi",
+    "bibimbap"
+   ],
+   "slotOf": {
+    "jeyuk": "A",
+    "tomatoegg": "B",
+    "salmon": "C",
+    "miyeok": "D",
+    "janchi": "E",
+    "bibimbap": "F"
+   },
+   "extras": {
+    "jeyuk": "gyeranguk",
+    "tomatoegg": "doenjangguk",
+    "salmon": "miyeokguk",
+    "miyeok": "dubukimchi",
+    "bibimbap": "bugeoguk"
+   },
+   "sides": [
+    "gamjajorim",
+    "quailjorim",
+    "hobak"
+   ],
+   "inv": {
+    "cabbage": 200,
+    "onion": 1,
+    "greenonion": 1.8,
+    "eomuk": 150,
+    "kimchi": 450,
+    "chili": 9,
+    "somyeon": 700,
+    "egg": 9
+   },
+   "v": 2
   }
  },
  "bridge": {
