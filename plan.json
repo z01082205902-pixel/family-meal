@@ -83,6 +83,51 @@
     "egg": 9
    },
    "v": 2
+  },
+  "48": {
+   "mains": [
+    "kalguksu",
+    "daepae",
+    "dakbokkeum",
+    "curry",
+    "doenjang",
+    "kimchibap"
+   ],
+   "slotOf": {
+    "daepae": "A",
+    "doenjang": "B",
+    "kalguksu": "C",
+    "dakbokkeum": "D",
+    "curry": "E",
+    "kimchibap": "F"
+   },
+   "extras": {
+    "daepae": "bugeoguk",
+    "doenjang": "gyeranjjim",
+    "curry": "kongnamulguk",
+    "kimchibap": "eomukguk"
+   },
+   "sides": [
+    "myeolchi",
+    "musaengchae",
+    "gamjachae"
+   ],
+   "inv": {
+    "cabbage": 200,
+    "greenonion": 2.4,
+    "eomuk": 150,
+    "chili": 6,
+    "somyeon": 500,
+    "egg": 9,
+    "potato": 2,
+    "garlic_whole": 150,
+    "miyeok": 20,
+    "beef_soup": 100,
+    "tomato": 1,
+    "bugeo": 60,
+    "radish": 1100
+   },
+   "v": 2
   }
  },
  "bridge": {
