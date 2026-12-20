@@ -172,6 +172,55 @@
     "kimchi": 600
    },
    "v": 2
+  },
+  "50": {
+   "mains": [
+    "suyuk",
+    "muguk",
+    "bibimguksu",
+    "godeungeojorim",
+    "chamchimayo",
+    "eggfriedrice"
+   ],
+   "slotOf": {
+    "suyuk": "A",
+    "chamchimayo": "B",
+    "godeungeojorim": "C",
+    "muguk": "D",
+    "bibimguksu": "E",
+    "eggfriedrice": "F"
+   },
+   "extras": {
+    "suyuk": "bugeoguk",
+    "chamchimayo": "sigeumchiguk",
+    "godeungeojorim": "doenjangguk",
+    "muguk": "hobakjeon",
+    "eggfriedrice": "miyeokguk"
+   },
+   "sides": [
+    "myeolchi",
+    "gamjajorim",
+    "oimuchim"
+   ],
+   "inv": {
+    "somyeon": 300,
+    "garlic_whole": 100,
+    "miyeok": 20,
+    "beef_soup": 100,
+    "tomato": 1,
+    "radish": 300,
+    "myeolchi": 100,
+    "onion": 1.5,
+    "kimchi": 300,
+    "chili": 5,
+    "jinmichae": 100,
+    "carrot": 1.5,
+    "greenonion": 2.7,
+    "zucchini": 0.7,
+    "egg": 7,
+    "bugeo": 60
+   },
+   "v": 2
   }
  },
  "bridge": {
